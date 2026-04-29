@@ -1,0 +1,5 @@
+mesa
+flask
+flask-cors
+numpy
+requests
